@@ -1,9 +1,9 @@
 nestPath: ./.nest
 targets:
 - reference: nicklockwood/SwiftFormat
-  version: 0.64.4
+  version: 0.64.8
   assetName: swiftformat.artifactbundle.zip
-  checksum: c2ba19f5f70a1aba089f836ada7960268ec9a68671d61059fec1a565afb50836
+  checksum: f1facdc9efbeb9cad2af7e91836178ca9854f909e86347385b263cd85ab44c3b
 - reference: realm/SwiftLint
   version: 0.65.1
   assetName: SwiftLintBinary.artifactbundle.zip
@@ -17,10 +17,10 @@ targets:
   assetName: periphery-3.8.0.artifactbundle.zip
   checksum: a9c7bfb1483dde1f4b660bc64183161fde3b519b7392add51ec8fe8b846cf494
 - reference: Ryu0118/my-swift-linter
-  version: 0.14.0
-  assetName: my-swift-linter-0.14.0.artifactbundle.zip
-  checksum: a5b5f2bb9312bcd6bc4dd194d94bb2e1a34027ef5996700bcc9c72dec863a030
+  version: 0.15.0
+  assetName: my-swift-linter-0.15.0.artifactbundle.zip
+  checksum: 3f65a16e7f547da1e20a3e22968d67bbe659dae859b68bd2ced5fe87c3a6cc58
 - reference: Ryu0118/docsync
-  version: 0.3.1
-  assetName: docsync-0.3.1.artifactbundle.zip
-  checksum: 8e8087d35bca6fc93a0db2d3fd043611c17a389f93141c35397b161e0cc1cea3
+  version: 0.3.2
+  assetName: docsync-0.3.2.artifactbundle.zip
+  checksum: 9607dba5d08a02b10fad3508d5af7afbab26e9e6b8b88598bfcc724bf27e940e
